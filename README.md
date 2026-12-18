@@ -4,7 +4,7 @@ Code and data for the bioinformatic case study in:
 
 > [Pirani RM](mailto:renatampirani@gmail.com), Rainha RN, Magalhães FM, da Silveira Filho RR, Werneck FP, Domingos FMCB and
 > Vasconcellos MM (2026) **Genomics in the Neotropics: Advances, biases, and future directions for
-> evolutionary research in Tetrapoda.** *Genetics and Molecular Biology*.
+> evolutionary research in Tetrapoda.** *Genetics and Molecular Biology* 49(suppl 2): e20250276.
 > doi:[10.1590/1678-4685-GMB-2025-0276](https://doi.org/10.1590/1678-4685-GMB-2025-0276)
 
 A plain-language summary of the article, in Portuguese and English, is at
@@ -138,6 +138,12 @@ number with at least one assembly, and `sampling_proportion` the ratio between t
   Neotropics. Other groups may hold similar records; they have not been audited yet.
 - **Country list.** Smaller Caribbean territories are not part of the Neotropical list (see above),
   although they have occurrence data.
+
+## Code authorship
+
+The analysis scripts were written by Felipe M. Magalhães
+([github.com/felipemm17](https://github.com/felipemm17)). Ricardo R. da Silveira Filho organized the
+repository and checked the outputs against the published tables.
 
 ## License
 
